@@ -91,8 +91,8 @@ export default function ComingSoonPage() {
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
             </a>
-            <a href="tel:+918980809394" className={styles.btnSecondary}>
-              +91 89808 09394
+            <a href="tel:+919106554380" className={styles.btnSecondary}>
+              +91 91065 54380
             </a>
           </div>
 
